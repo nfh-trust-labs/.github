@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Trust Labs by NFH. Open infrastructure for verifiable trust between people, organisations and AI agents.">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4493f8"/>
+      <stop offset="1" stop-color="#3fb950"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#0f1d33"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#30363d"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="16" fill="url(#dots)" opacity="0.8"/>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="16" fill="none" stroke="#30363d"/>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="64" y="70" width="64" height="6" rx="3" fill="url(#brand)"/>
+    <text x="64" y="144" font-size="58" font-weight="700" fill="#f0f6fc">Trust Labs <tspan fill="#4493f8">by NFH</tspan></text>
+    <text x="64" y="192" font-size="25" fill="#9198a1">Open infrastructure for verifiable trust</text>
+    <text x="64" y="226" font-size="25" fill="#9198a1">between people, organisations and AI agents.</text>
+    <text x="64" y="272" font-size="17" font-weight="600" fill="#3fb950" letter-spacing="3">DEDI  ·  OPENCRED</text>
+  </g>
+
+  <g stroke="url(#brand)" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.85">
+    <path d="M880 100 L990 62 L1120 96 L1210 170 L1150 250 L1010 262 L890 220 Z"/>
+    <path d="M880 100 L1040 165 M990 62 L1040 165 M1120 96 L1040 165 M1210 170 L1040 165 M1150 250 L1040 165 M1010 262 L1040 165 M890 220 L1040 165"/>
+  </g>
+  <g fill="#0d1117" stroke="url(#brand)" stroke-width="3">
+    <circle cx="880" cy="100" r="8"/>
+    <circle cx="990" cy="62" r="8"/>
+    <circle cx="1120" cy="96" r="10"/>
+    <circle cx="1210" cy="170" r="8"/>
+    <circle cx="1150" cy="250" r="8"/>
+    <circle cx="1010" cy="262" r="8"/>
+    <circle cx="890" cy="220" r="10"/>
+  </g>
+  <circle cx="1040" cy="165" r="34" fill="url(#brand)"/>
+  <path d="M1024 166 L1035 177 L1057 152" fill="none" stroke="#0d1117" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
